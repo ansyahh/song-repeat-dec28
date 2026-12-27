@@ -14,8 +14,8 @@ const MAX_CHARS = 200;
 // that make my thumb reach for replay.
 const beats: string[] = [
   "Radiohead's 'Let Down,' three winters on late buses home:",
-  "at 3:48 'one day I am gonna grow wings' blooms between the left-right guitars,",
-  "and my thumb hits replay before the last chord fades.",
+  "at 3:59 Thom sings 'one day I am gonna grow wings' over his own voice,",
+  "and I restart it even when I've reached my stop.",
 ];
 
 function buildLine(parts: string[]): string {
